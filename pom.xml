@@ -48,7 +48,7 @@
         <logback.version>1.6.8</logback.version>
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <guava.version>33.8.0-jre</guava.version>
-        <groovy.version>6.0.0</groovy.version>
+        <groovy.version>6.0.1</groovy.version>
         <vertx.version>5.2.3</vertx.version>
         <freemarker.version>2.3.35</freemarker.version>
         <picocli.version>4.7.7</picocli.version>
@@ -135,7 +135,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-util</artifactId>
-            <version>4.23.0</version>
+            <version>4.24.0</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.slf4j</groupId>
@@ -179,7 +179,7 @@
         <dependency>
             <groupId>org.jline</groupId>
             <artifactId>jline</artifactId>
-            <version>4.7.0</version>
+            <version>4.7.1</version>
         </dependency>
 
         <!-- Markdown parser -->
@@ -310,13 +310,13 @@
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-core</artifactId>
-            <version>5.24.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-junit-jupiter</artifactId>
-            <version>5.24.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
